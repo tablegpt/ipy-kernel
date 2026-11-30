@@ -1,4 +1,4 @@
-FROM elyra/kernel-py:3.2.3
+FROM elyra/kernel-py:3.5.0
 
 USER root
 
